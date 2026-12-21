@@ -15,7 +15,7 @@ This chair is organized around data sciences in a broad sense with the goal of b
 The main activities of the chair are:
 
 - It organizes the monthly [_Data Science Colloquium of the ENS_](seminar/).
-- It hosts the "_Laplace Junior Professor Chair in Data Science_" program, see the [job openings announcements](jobs/) for more details.
+- It hosts the "_Laplace Junior Postdoc Chair in Data Science_" program, see the [job openings announcements](jobs/) for more details.
 - It supports the [_Challenge Data_ program](https://challengedata.ens.fr/).
 
 Scientific Committee
